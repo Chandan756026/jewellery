@@ -90,7 +90,7 @@ export default function Hero() {
 
         {/* 1 · Opening */}
         <div className="copy copy--open" style={text(1 - seg(p, 0.07, 0.15), 0)}>
-          <p className="eyebrow">A warm welcome. A timeless bond.</p>
+          <p className="eyebrow">A warm welcome.</p>
           <h1 className="wordmark">
             {site.name.toUpperCase()}
             <span className="wordmark__rule" />
